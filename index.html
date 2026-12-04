@@ -1,139 +1,408 @@
-<!doctype html>
+ 
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>H&L Pool Service | Professional Pool Care in Las Vegas</title>
-  <meta name="description" content="Professional weekly pool service, repairs, filter cleaning and water care in Las Vegas.">
-  <link rel="icon" href="logo.png">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>H&L Pool Service | Las Vegas Pool Care</title>
+<meta name="description" content="Professional pool maintenance, cleaning and equipment service in Las Vegas and North Las Vegas.">
+<link rel="icon" href="logo.png">
+<style>
+:root {
+  --navy: #08263e;
+  --blue: #007e98;
+  --aqua: #46e0d4;
+  --light: #f1f8fa;
+}
+* {box-sizing:border-box}
+html {scroll-behavior:smooth}
+body {
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--navy);
+  background:white;
+  line-height:1.65;
+}
+header {
+  background:white;
+  padding:15px 5%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:15px;
+  position:sticky;
+  top:0;
+  z-index:100;
+  box-shadow:0 3px 20px #08263e12;
+}
+.brand img {
+  width:150px;
+  height:80px;
+  object-fit:contain;
+}
+nav {
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:22px;
+}
+nav a {
+  color:var(--navy);
+  text-decoration:none;
+  font-weight:600;
+  font-size:14px;
+}
+.btn {
+  display:inline-block;
+  padding:15px 26px;
+  background:var(--aqua);
+  color:var(--navy);
+  border:0;
+  border-radius:8px;
+  text-decoration:none;
+  font-weight:bold;
+  cursor:pointer;
+  font-size:15px;
+}
+.btn:hover {background:#87f0e8}
+.hero {
+  min-height:650px;
+  display:flex;
+  align-items:center;
+  padding:90px 7%;
+  color:white;
+  background:
+    linear-gradient(90deg,rgba(4,25,44,.94),rgba(4,25,44,.35)),
+    url('hero.jpg') center/cover;
+}
+.hero-content {max-width:720px}
+.eyebrow {
+  text-transform:uppercase;
+  letter-spacing:3px;
+  font-size:12px;
+  font-weight:bold;
+  color:var(--blue);
+}
+.hero .eyebrow {color:var(--aqua)}
+h1 {
+  font-size:clamp(42px,6vw,76px);
+  line-height:1.08;
+  letter-spacing:-2px;
+  margin:22px 0;
+}
+h1 span {color:var(--aqua)}
+.hero p {
+  font-size:19px;
+  max-width:570px;
+  color:#edf7ff;
+}
+.hero .btn {margin-top:18px}
+.trust {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  background:var(--navy);
+  color:white;
+  text-align:center;
+  padding:30px 5%;
+  gap:20px;
+}
+.trust strong {
+  display:block;
+  color:var(--aqua);
+  font-size:20px;
+}
+section {scroll-margin-top:150px}
+.section {padding:85px 7%}
+.heading {
+  text-align:center;
+  max-width:750px;
+  margin:0 auto 40px;
+}
+h2 {
+  font-size:clamp(30px,4vw,46px);
+  line-height:1.2;
+  margin:15px 0;
+  letter-spacing:-1px;
+}
+.cards {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:24px;
+}
+.card {
+  padding:32px;
+  border:1px solid #dce8ed;
+  border-radius:14px;
+  background:white;
+  box-shadow:0 8px 30px #08263e08;
+}
+.card .number {
+  color:var(--blue);
+  font-size:25px;
+  font-weight:bold;
+}
+.card h3 {font-size:21px}
+.card p {color:#526779}
+.about {
+  background:var(--light);
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:50px;
+  align-items:center;
+}
+.about img {
+  width:100%;
+  height:420px;
+  object-fit:cover;
+  border-radius:16px;
+}
+.checks {
+  list-style:none;
+  padding:0;
+}
+.checks li {padding:8px 0}
+.checks li:before {
+  content:"✓";
+  color:var(--blue);
+  font-weight:bold;
+  margin-right:12px;
+}
+.gallery {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+}
+.gallery img {
+  width:100%;
+  height:280px;
+  object-fit:cover;
+  border-radius:12px;
+}
+.contact {
+  background:var(--navy);
+  color:white;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:45px;
+}
+.contact .eyebrow {color:var(--aqua)}
+.contact a {color:var(--aqua)}
+form {
+  background:white;
+  color:var(--navy);
+  padding:30px;
+  border-radius:16px;
+}
+label {
+  display:block;
+  font-size:14px;
+  font-weight:bold;
+  margin-bottom:15px;
+}
+input,select,textarea {
+  display:block;
+  width:100%;
+  padding:13px;
+  margin-top:6px;
+  border:1px solid #cbd9e1;
+  border-radius:7px;
+  font:inherit;
+  background:#f8fafb;
+  color:var(--navy);
+}
+textarea {min-height:100px}
+form .btn {width:100%}
+footer {
+  background:#041b2c;
+  color:#c1d3df;
+  padding:35px 7%;
+  text-align:center;
+  font-size:14px;
+}
+footer a {color:var(--aqua)}
+@media(max-width:800px) {
+  header {justify-content:center}
+  nav {justify-content:center;gap:14px}
+  .hero {min-height:560px;padding:65px 6%}
+  .cards,.gallery {grid-template-columns:1fr 1fr}
+  .about,.contact {grid-template-columns:1fr}
+  .trust {grid-template-columns:1fr 1fr}
+  .section {padding:55px 6%}
+}
+@media(max-width:480px) {
+  .cards,.gallery {grid-template-columns:1fr}
+  .gallery img {height:260px}
+  .about img {height:300px}
+  form {padding:22px}
+}
+</style>
 </head>
 <body>
-<header class="site-header">
-  <a class="brand" href="#top">
-    <img src="logo.png" alt="H&L Pool Service logo">
-    <span><b>H&L Pool Service</b><small>Reliable pool care in Las Vegas</small></span>
+
+<header>
+  <a class="brand" href="#home">
+    <img src="logo.png" alt="H&L Pool Service">
   </a>
-  <nav>
+  <nav aria-label="Main navigation">
     <a href="#services">Services</a>
-    <a href="#about">Why H&L</a>
+    <a href="#about">About Us</a>
     <a href="#gallery">Gallery</a>
-    <a href="#quote" class="nav-cta">Free estimate</a>
+    <a class="btn" href="#quote">Free Estimate</a>
   </nav>
 </header>
 
-<main id="top">
-  <section class="hero">
-    <div class="hero-copy">
-      <span class="eyebrow">Las Vegas pool professionals</span>
-      <h1>Clean water.<br>Reliable service.<br>Less stress.</h1>
-      <p>Weekly pool maintenance, equipment checks, repairs and personalized water care for homeowners who want their pool ready to enjoy.</p>
-      <div class="hero-actions">
-        <a class="button primary" href="#quote">Request a free estimate</a>
-        <a class="button secondary" href="mailto:hylpoolservicellc@gmail.com">Email H&L</a>
-      </div>
-      <div class="trust-row">
-        <span>✓ Weekly service</span><span>✓ Service photos</span><span>✓ Clear communication</span>
-      </div>
-    </div>
-    <div class="hero-card">
-      <div class="water-orb"></div>
-      <div class="hero-card-content">
-        <span>Professional pool care</span>
-        <strong>Built around your pool</strong>
-        <p>Every pool is different. H&L tracks the condition, equipment and service history of your pool to provide consistent care.</p>
-      </div>
-    </div>
-  </section>
+<main id="home">
 
-  <section class="stats">
-    <article><strong>Weekly</strong><span>Pool maintenance</span></article>
-    <article><strong>Photo</strong><span>Service confirmation</span></article>
-    <article><strong>Local</strong><span>Las Vegas service</span></article>
-    <article><strong>Direct</strong><span>Owner communication</span></article>
-  </section>
+<section class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">Las Vegas • North Las Vegas</div>
+    <h1>Your pool.<br>Our passion.<br><span>Crystal clear.</span></h1>
+    <p>Professional pool care designed for your lifestyle. Enjoy your backyard while we take care of the water.</p>
+    <a class="btn" href="#quote">Get Your Free Estimate</a>
+  </div>
+</section>
 
-  <section id="services" class="section">
-    <div class="section-heading">
-      <span class="eyebrow">What we do</span>
-      <h2>Pool service that covers the details</h2>
-      <p>From routine cleaning to equipment problems, H&L helps keep your pool safe, clean and ready.</p>
-    </div>
-    <div class="card-grid">
-      <article class="service-card"><span>🧹</span><h3>Weekly pool service</h3><p>Skimming, brushing, baskets, water testing and routine equipment inspection.</p></article>
-      <article class="service-card"><span>🧪</span><h3>Water chemistry</h3><p>Testing and adjustment of chlorine, pH, alkalinity and other important water conditions.</p></article>
-      <article class="service-card"><span>🔧</span><h3>Pool repairs</h3><p>Diagnosis and repair planning for pumps, filters, plumbing, leaks and pool equipment.</p></article>
-      <article class="service-card"><span>🌀</span><h3>Filter cleaning</h3><p>Professional filter cleaning to improve circulation, water quality and equipment performance.</p></article>
-      <article class="service-card"><span>📸</span><h3>Service photos</h3><p>Receive a completion photo and service message after your pool has been serviced.</p></article>
-      <article class="service-card"><span>🌴</span><h3>Desert pool care</h3><p>Service recommendations designed for Las Vegas heat, wind, dust and seasonal conditions.</p></article>
-    </div>
-  </section>
+<div class="trust">
+  <div><strong>Weekly</strong>Reliable maintenance</div>
+  <div><strong>Local</strong>Las Vegas pool care</div>
+  <div><strong>Personal</strong>Direct communication</div>
+  <div><strong>Professional</strong>Attention to detail</div>
+</div>
 
-  <section id="about" class="section split">
-    <div>
-      <span class="eyebrow">Why choose H&L</span>
-      <h2>Personal service without the runaround</h2>
-      <p>H&L Pool Service is built around reliable communication and consistent work. You know who is caring for your pool, what was completed and when service was performed.</p>
-      <ul class="check-list">
-        <li>Direct communication with the owner</li>
-        <li>Consistent weekly scheduling</li>
-        <li>Service history and pool notes</li>
-        <li>Clear recommendations before repairs</li>
-        <li>Photos after completed service</li>
-      </ul>
-    </div>
-    <div class="quote-card">
-      <span>Our promise</span>
-      <blockquote>“We treat every pool like it belongs to our own family.”</blockquote>
-      <p>H&L Pool Service LLC</p>
-    </div>
-  </section>
+<section class="section" id="services">
+  <div class="heading">
+    <div class="eyebrow">Our services</div>
+    <h2>Everything your pool needs</h2>
+    <p>Dependable pool care for the Nevada desert.</p>
+  </div>
+  <div class="cards">
+    <article class="card">
+      <span class="number">01</span>
+      <h3>Weekly Pool Service</h3>
+      <p>Skimming, brushing, basket cleaning, water testing and routine equipment inspections.</p>
+    </article>
+    <article class="card">
+      <span class="number">02</span>
+      <h3>Water Chemistry</h3>
+      <p>Professional water testing and chemical balancing for clean, comfortable swimming water.</p>
+    </article>
+    <article class="card">
+      <span class="number">03</span>
+      <h3>Equipment Service</h3>
+      <p>Equipment inspections, troubleshooting and repair recommendations.</p>
+    </article>
+    <article class="card">
+      <span class="number">04</span>
+      <h3>Filter Cleaning</h3>
+      <p>Thorough filter cleaning to support circulation and water clarity.</p>
+    </article>
+    <article class="card">
+      <span class="number">05</span>
+      <h3>Acid Washing</h3>
+      <p>Specialized cleaning for eligible pool surfaces affected by stains and buildup.</p>
+    </article>
+    <article class="card">
+      <span class="number">06</span>
+      <h3>Pool Restoration</h3>
+      <p>Consultation and service options to help restore the beauty of your swimming pool.</p>
+    </article>
+  </div>
+</section>
 
-  <section id="gallery" class="section">
-    <div class="section-heading">
-      <span class="eyebrow">Our work</span>
-      <h2>Clean pools speak for themselves</h2>
-      <p>Add your best before-and-after photos here as the website grows.</p>
-    </div>
-    <div class="gallery">
-      <div class="gallery-placeholder"><span>Before & after</span></div>
-      <div class="gallery-placeholder"><span>Weekly service</span></div>
-      <div class="gallery-placeholder"><span>Equipment repair</span></div>
-    </div>
-  </section>
+<section class="section about" id="about">
+  <img src="luxury-1.jpg" alt="Beautiful residential swimming pool" loading="lazy">
+  <div>
+    <div class="eyebrow">The H&L difference</div>
+    <h2>More than a pool cleaning company.</h2>
+    <p>At H&L Pool Service LLC, we believe your pool should be a place to relax, not another responsibility to worry about.</p>
+    <ul class="checks">
+      <li>Consistent weekly maintenance</li>
+      <li>Direct communication with the owner</li>
+      <li>Personalized attention to your pool</li>
+      <li>Clear service recommendations</li>
+      <li>Care designed for Las Vegas weather</li>
+    </ul>
+    <a class="btn" href="#quote">Work With Us</a>
+  </div>
+</section>
 
-  <section id="quote" class="section quote-section">
-    <div>
-      <span class="eyebrow">Free estimate</span>
-      <h2>Tell us about your pool</h2>
-      <p>Complete this short form. It opens your email with the information ready to send to H&L Pool Service.</p>
-    </div>
-    <form id="quoteForm">
-      <label>Name<input id="name" required></label>
-      <label>Email<input id="email" type="email" required></label>
-      <label>Phone<input id="phone" type="tel"></label>
-      <label>ZIP code<input id="zip" inputmode="numeric"></label>
-      <label>What do you need?
-        <select id="service">
-          <option>Weekly pool service</option>
-          <option>Pool repair</option>
-          <option>Filter cleaning</option>
-          <option>Water chemistry help</option>
-          <option>Other</option>
-        </select>
-      </label>
-      <label>Message<textarea id="message" placeholder="Tell us about your pool or the problem you are having."></textarea></label>
-      <button class="button primary" type="submit">Send estimate request</button>
-    </form>
-  </section>
+<section class="section" id="gallery">
+  <div class="heading">
+    <div class="eyebrow">Pool inspiration</div>
+    <h2>A backyard worth enjoying.</h2>
+    <p>Beautiful water. Relaxing spaces. Better pool days.</p>
+  </div>
+  <div class="gallery">
+    <img src="family-1.jpg" alt="Family swimming pool" loading="lazy">
+    <img src="luxury-2.jpg" alt="Luxury swimming pool" loading="lazy">
+    <img src="family-2.jpg" alt="Residential backyard pool" loading="lazy">
+  </div>
+</section>
+
+<section class="section contact" id="quote">
+  <div>
+    <div class="eyebrow">Get started today</div>
+    <h2>Ready for a cleaner pool?</h2>
+    <p>Request your free estimate and tell us how we can help.</p>
+    <p>Serving Las Vegas and North Las Vegas, Nevada.</p>
+    <p>Email us:<br>
+      <a href="mailto:hylpoolservicellc@gmail.com">hylpoolservicellc@gmail.com</a>
+    </p>
+  </div>
+
+  <form id="quoteForm">
+    <label>Full name
+      <input name="name" autocomplete="name" required>
+    </label>
+    <label>Phone number
+      <input name="phone" type="tel" autocomplete="tel" required>
+    </label>
+    <label>Email address
+      <input name="email" type="email" autocomplete="email" required>
+    </label>
+    <label>ZIP code
+      <input name="zip" inputmode="numeric" autocomplete="postal-code" required>
+    </label>
+    <label>Service needed
+      <select name="service">
+        <option>Weekly Pool Service</option>
+        <option>Equipment Service</option>
+        <option>Filter Cleaning</option>
+        <option>Acid Washing</option>
+        <option>Pool Restoration</option>
+        <option>Other</option>
+      </select>
+    </label>
+    <label>Tell us about your pool
+      <textarea name="message"></textarea>
+    </label>
+    <button class="btn" type="submit">Request Free Estimate</button>
+    <small>Opens your email app to send your request.</small>
+  </form>
+</section>
+
 </main>
 
 <footer>
-  <img src="logo.png" alt="">
-  <div><b>H&L Pool Service LLC</b><span>Professional pool care in Las Vegas, Nevada</span></div>
-  <a href="mailto:hylpoolservicellc@gmail.com">hylpoolservicellc@gmail.com</a>
+  <strong>H&L Pool Service LLC</strong>
+  <p>Professional Pool Care • Las Vegas, Nevada</p>
+  <a href="mailto:hylpoolservicellc@gmail.com">Contact Us</a>
+  <p>© 2026 H&L Pool Service LLC. All rights reserved.</p>
 </footer>
 
-<script src="app.js"></script>
+<script>
+document.getElementById('quoteForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  const data=new FormData(this);
+  const body=Array.from(data.entries())
+    .map(([key,value])=>key+': '+value)
+    .join('\n');
+  window.location.href='mailto:hylpoolservicellc@gmail.com?subject='+
+    encodeURIComponent('New Pool Service Estimate')+
+    '&body='+encodeURIComponent(body);
+});
+</script>
+
 </body>
 </html>
