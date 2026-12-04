@@ -1,255 +1,379 @@
- 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>H&L Pool Service | Las Vegas Pool Care</title>
-<meta name="description" content="Professional pool maintenance, cleaning and equipment service in Las Vegas and North Las Vegas.">
+<meta name="theme-color" content="#08263e">
+<title>H&L Pool Service LLC | Pool Cleaning & Maintenance Las Vegas</title>
+<meta name="description" content="Professional weekly pool cleaning, equipment service, filter cleaning, acid washing and pool restoration in Las Vegas and North Las Vegas. Request a free estimate.">
 <link rel="icon" href="logo.png">
 <style>
-:root {
-  --navy: #08263e;
-  --blue: #007e98;
-  --aqua: #46e0d4;
-  --light: #f1f8fa;
+:root{
+  --navy:#08263e;
+  --blue:#007e98;
+  --aqua:#46e0d4;
+  --gold:#d4b36a;
+  --light:#f1f8fa;
 }
-* {box-sizing:border-box}
-html {scroll-behavior:smooth}
-body {
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
   margin:0;
   font-family:Arial,Helvetica,sans-serif;
   color:var(--navy);
   background:white;
-  line-height:1.65;
+  line-height:1.6;
 }
-header {
-  background:white;
-  padding:15px 5%;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  flex-wrap:wrap;
-  gap:15px;
+header{
   position:sticky;
   top:0;
   z-index:100;
-  box-shadow:0 3px 20px #08263e12;
+  background:white;
+  box-shadow:0 3px 20px #08263e15;
 }
-.brand img {
-  width:150px;
-  height:80px;
-  object-fit:contain;
-}
-nav {
+.header-inner{
+  max-width:1400px;
+  margin:auto;
+  padding:8px 5%;
   display:flex;
   align-items:center;
-  flex-wrap:wrap;
-  gap:22px;
+  justify-content:space-between;
+  gap:20px;
 }
-nav a {
+.brand img{
+  width:145px;
+  height:70px;
+  object-fit:contain;
+  display:block;
+}
+nav{
+  display:flex;
+  align-items:center;
+  gap:24px;
+}
+nav a{
   color:var(--navy);
   text-decoration:none;
-  font-weight:600;
+  font-weight:bold;
   font-size:14px;
 }
-.btn {
-  display:inline-block;
-  padding:15px 26px;
+.menu-toggle{
+  display:none;
+  background:var(--navy);
+  color:white;
+  border:0;
+  border-radius:8px;
+  padding:10px 15px;
+  font-size:23px;
+  cursor:pointer;
+}
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:14px 24px;
   background:var(--aqua);
   color:var(--navy);
   border:0;
   border-radius:8px;
   text-decoration:none;
   font-weight:bold;
-  cursor:pointer;
   font-size:15px;
+  cursor:pointer;
 }
-.btn:hover {background:#87f0e8}
-.hero {
-  min-height:650px;
+.btn:hover{background:#87f0e8}
+.btn-outline{
+  background:transparent;
+  border:1px solid white;
+  color:white;
+}
+.btn-outline:hover{
+  background:white;
+  color:var(--navy);
+}
+.hero{
+  min-height:620px;
   display:flex;
   align-items:center;
-  padding:90px 7%;
+  padding:80px 7%;
   color:white;
   background:
-    linear-gradient(90deg,rgba(4,25,44,.94),rgba(4,25,44,.35)),
-    url('hero.jpg') center/cover;
+  linear-gradient(90deg,rgba(4,25,44,.93),rgba(4,25,44,.40)),
+  url('luxury-1.jpg') center/cover;
 }
-.hero-content {max-width:720px}
-.eyebrow {
+.hero-content{max-width:720px}
+.eyebrow{
   text-transform:uppercase;
-  letter-spacing:3px;
+  letter-spacing:2.5px;
   font-size:12px;
   font-weight:bold;
   color:var(--blue);
 }
-.hero .eyebrow {color:var(--aqua)}
-h1 {
+.hero .eyebrow,.contact .eyebrow{
+  color:var(--gold);
+}
+h1{
   font-size:clamp(42px,6vw,76px);
   line-height:1.08;
   letter-spacing:-2px;
-  margin:22px 0;
+  margin:20px 0;
 }
-h1 span {color:var(--aqua)}
-.hero p {
+h1 span{color:var(--aqua)}
+.hero p{
   font-size:19px;
-  max-width:570px;
+  max-width:560px;
   color:#edf7ff;
 }
-.hero .btn {margin-top:18px}
-.trust {
+.actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:25px;
+}
+.trust{
   display:grid;
   grid-template-columns:repeat(4,1fr);
   background:var(--navy);
   color:white;
   text-align:center;
-  padding:30px 5%;
-  gap:20px;
+  padding:25px 5%;
+  gap:15px;
+  border-bottom:3px solid var(--gold);
 }
-.trust strong {
+.trust strong{
   display:block;
   color:var(--aqua);
-  font-size:20px;
+  font-size:19px;
 }
-section {scroll-margin-top:150px}
-.section {padding:85px 7%}
-.heading {
+.trust div{font-size:14px}
+section{scroll-margin-top:95px}
+.section{padding:75px 7%}
+.heading{
   text-align:center;
   max-width:750px;
-  margin:0 auto 40px;
+  margin:0 auto 35px;
 }
-h2 {
-  font-size:clamp(30px,4vw,46px);
+h2{
+  font-size:clamp(29px,4vw,46px);
   line-height:1.2;
-  margin:15px 0;
+  margin:12px 0;
   letter-spacing:-1px;
 }
-.cards {
+.cards{
   display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:24px;
+  grid-template-columns:repeat(4,1fr);
+  gap:18px;
 }
-.card {
-  padding:32px;
+.card{
+  padding:24px;
   border:1px solid #dce8ed;
   border-radius:14px;
   background:white;
-  box-shadow:0 8px 30px #08263e08;
+  box-shadow:0 8px 25px #08263e09;
+  border-top:3px solid var(--gold);
 }
-.card .number {
-  color:var(--blue);
+.service-icon{
+  width:48px;
+  height:48px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:12px;
+  background:var(--light);
   font-size:25px;
-  font-weight:bold;
 }
-.card h3 {font-size:21px}
-.card p {color:#526779}
-.about {
+.card h3{
+  font-size:19px;
+  line-height:1.3;
+  margin:15px 0 8px;
+}
+.card p{
+  color:#526779;
+  font-size:14px;
+  margin:0;
+}
+.about{
   background:var(--light);
   display:grid;
   grid-template-columns:1fr 1fr;
-  gap:50px;
+  gap:45px;
   align-items:center;
 }
-.about img {
+.about img{
   width:100%;
   height:420px;
   object-fit:cover;
   border-radius:16px;
 }
-.checks {
+.checks{
   list-style:none;
   padding:0;
 }
-.checks li {padding:8px 0}
-.checks li:before {
+.checks li{padding:7px 0}
+.checks li:before{
   content:"✓";
   color:var(--blue);
   font-weight:bold;
   margin-right:12px;
 }
-.gallery {
+.gallery{
   display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:18px;
+  grid-template-columns:repeat(4,1fr);
+  gap:15px;
 }
-.gallery img {
+.gallery img{
   width:100%;
-  height:280px;
+  height:250px;
   object-fit:cover;
   border-radius:12px;
 }
-.contact {
+.contact{
   background:var(--navy);
   color:white;
   display:grid;
   grid-template-columns:1fr 1fr;
-  gap:45px;
+  gap:40px;
 }
-.contact .eyebrow {color:var(--aqua)}
-.contact a {color:var(--aqua)}
-form {
+.contact a{color:var(--aqua)}
+.contact .btn{color:var(--navy)}
+.contact .btn-outline{color:white}
+.contact .btn-outline:hover{color:var(--navy)}
+form{
   background:white;
   color:var(--navy);
-  padding:30px;
+  padding:28px;
   border-radius:16px;
 }
-label {
+label{
   display:block;
   font-size:14px;
   font-weight:bold;
-  margin-bottom:15px;
+  margin-bottom:14px;
 }
-input,select,textarea {
+input,select,textarea{
   display:block;
   width:100%;
-  padding:13px;
-  margin-top:6px;
+  padding:12px;
+  margin-top:5px;
   border:1px solid #cbd9e1;
   border-radius:7px;
   font:inherit;
+  font-size:16px;
   background:#f8fafb;
   color:var(--navy);
 }
-textarea {min-height:100px}
-form .btn {width:100%}
-footer {
+textarea{min-height:90px;resize:vertical}
+form .btn{width:100%}
+form small{
+  display:block;
+  margin-top:10px;
+  color:#526779;
+}
+footer{
   background:#041b2c;
   color:#c1d3df;
-  padding:35px 7%;
+  padding:35px 6%;
   text-align:center;
   font-size:14px;
 }
-footer a {color:var(--aqua)}
-@media(max-width:800px) {
-  header {justify-content:center}
-  nav {justify-content:center;gap:14px}
-  .hero {min-height:560px;padding:65px 6%}
-  .cards,.gallery {grid-template-columns:1fr 1fr}
-  .about,.contact {grid-template-columns:1fr}
-  .trust {grid-template-columns:1fr 1fr}
-  .section {padding:55px 6%}
+footer a{color:var(--aqua)}
+footer img{
+  width:130px;
+  height:80px;
+  object-fit:contain;
+  background:white;
+  border-radius:10px;
 }
-@media(max-width:480px) {
-  .cards,.gallery {grid-template-columns:1fr}
-  .gallery img {height:260px}
-  .about img {height:300px}
-  form {padding:22px}
+.mobile-contact{display:none}
+@media(max-width:1050px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:800px){
+  .header-inner{padding:5px 5%}
+  .brand img{width:120px;height:62px}
+  .menu-toggle{display:block}
+  nav{
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    right:0;
+    background:white;
+    padding:20px 6%;
+    box-shadow:0 10px 20px #08263e15;
+    flex-direction:column;
+    align-items:stretch;
+    gap:15px;
+  }
+  nav.open{display:flex}
+  .hero{min-height:510px;padding:55px 6%}
+  .hero p{font-size:17px}
+  .about,.contact{grid-template-columns:1fr}
+  .trust{grid-template-columns:1fr 1fr}
+  .section{padding:50px 5%}
+  .gallery{grid-template-columns:1fr 1fr}
+  .gallery img{height:190px}
+  .about img{height:300px}
+  .mobile-contact{
+    position:fixed;
+    bottom:0;
+    left:0;
+    right:0;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    z-index:200;
+    background:var(--navy);
+    padding:8px 12px calc(8px + env(safe-area-inset-bottom));
+    gap:10px;
+    box-shadow:0 -3px 15px #0002;
+  }
+  .mobile-contact a{
+    text-decoration:none;
+    text-align:center;
+    font-size:14px;
+    font-weight:bold;
+    padding:12px 6px;
+    border-radius:8px;
+  }
+  .call{background:var(--aqua);color:var(--navy)}
+  .text{background:white;color:var(--navy)}
+  footer{padding-bottom:110px}
+}
+@media(max-width:480px){
+  .cards{gap:10px}
+  .card{padding:15px}
+  .card h3{font-size:16px}
+  .card p{font-size:13px}
+  .gallery{gap:10px}
+  .gallery img{height:150px}
+  form{padding:20px}
+  .hero .actions .btn{width:100%}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
 }
 </style>
 </head>
 <body>
 
 <header>
-  <a class="brand" href="#home">
-    <img src="logo.png" alt="H&L Pool Service">
-  </a>
-  <nav aria-label="Main navigation">
-    <a href="#services">Services</a>
-    <a href="#about">About Us</a>
-    <a href="#gallery">Gallery</a>
-    <a class="btn" href="#quote">Free Estimate</a>
-  </nav>
+  <div class="header-inner">
+    <a class="brand" href="#home">
+      <img src="logo.png" alt="H&L Pool Service LLC">
+    </a>
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Toggle navigation"
+      aria-controls="navigation"
+      aria-expanded="false">☰</button>
+    <nav id="navigation" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#about">About Us</a>
+      <a href="#gallery">Gallery</a>
+      <a class="btn" href="#quote">Free Estimate</a>
+    </nav>
+  </div>
 </header>
 
 <main id="home">
@@ -259,7 +383,10 @@ footer a {color:var(--aqua)}
     <div class="eyebrow">Las Vegas • North Las Vegas</div>
     <h1>Your pool.<br>Our passion.<br><span>Crystal clear.</span></h1>
     <p>Professional pool care designed for your lifestyle. Enjoy your backyard while we take care of the water.</p>
-    <a class="btn" href="#quote">Get Your Free Estimate</a>
+    <div class="actions">
+      <a class="btn" href="#quote">Get Your Free Estimate</a>
+      <a class="btn btn-outline" href="tel:+17028242442">Call (702) 824-2442</a>
+    </div>
   </div>
 </section>
 
@@ -273,45 +400,65 @@ footer a {color:var(--aqua)}
 <section class="section" id="services">
   <div class="heading">
     <div class="eyebrow">Our services</div>
-    <h2>Everything your pool needs</h2>
+    <h2>Everything your pool needs.</h2>
     <p>Dependable pool care for the Nevada desert.</p>
   </div>
+
   <div class="cards">
+
     <article class="card">
-      <span class="number">01</span>
-      <h3>Weekly Pool Service</h3>
-      <p>Skimming, brushing, basket cleaning, water testing and routine equipment inspections.</p>
+      <div class="service-icon" aria-hidden="true">🌊</div>
+      <h3>Weekly Pool Maintenance</h3>
+      <p>Skimming, brushing, basket cleaning, water testing and routine inspections.</p>
     </article>
+
     <article class="card">
-      <span class="number">02</span>
+      <div class="service-icon" aria-hidden="true">💧</div>
       <h3>Water Chemistry</h3>
-      <p>Professional water testing and chemical balancing for clean, comfortable swimming water.</p>
+      <p>Water testing and chemical balancing for clean, comfortable swimming water.</p>
     </article>
+
     <article class="card">
-      <span class="number">03</span>
-      <h3>Equipment Service</h3>
-      <p>Equipment inspections, troubleshooting and repair recommendations.</p>
+      <div class="service-icon" aria-hidden="true">🔧</div>
+      <h3>Equipment Repairs</h3>
+      <p>Pool equipment troubleshooting, inspections and repair options.</p>
     </article>
+
     <article class="card">
-      <span class="number">04</span>
+      <div class="service-icon" aria-hidden="true">⚙️</div>
       <h3>Filter Cleaning</h3>
       <p>Thorough filter cleaning to support circulation and water clarity.</p>
     </article>
+
     <article class="card">
-      <span class="number">05</span>
+      <div class="service-icon" aria-hidden="true">✨</div>
       <h3>Acid Washing</h3>
       <p>Specialized cleaning for eligible pool surfaces affected by stains and buildup.</p>
     </article>
+
     <article class="card">
-      <span class="number">06</span>
-      <h3>Pool Restoration</h3>
-      <p>Consultation and service options to help restore the beauty of your swimming pool.</p>
+      <div class="service-icon" aria-hidden="true">🫧</div>
+      <h3>Green Pool Recovery</h3>
+      <p>Treatment and cleaning options to help restore neglected pools.</p>
     </article>
+
+    <article class="card">
+      <div class="service-icon" aria-hidden="true">▦</div>
+      <h3>Tile Cleaning</h3>
+      <p>Cleaning options for calcium deposits and buildup along your pool waterline.</p>
+    </article>
+
+    <article class="card">
+      <div class="service-icon" aria-hidden="true">🏊</div>
+      <h3>Pool Resurfacing</h3>
+      <p>Consultation and resurfacing options to restore the beauty of your swimming pool.</p>
+    </article>
+
   </div>
 </section>
 
 <section class="section about" id="about">
-  <img src="luxury-1.jpg" alt="Beautiful residential swimming pool" loading="lazy">
+  <img src="hero.jpg" alt="Residential swimming pool" loading="lazy">
   <div>
     <div class="eyebrow">The H&L difference</div>
     <h2>More than a pool cleaning company.</h2>
@@ -337,6 +484,7 @@ footer a {color:var(--aqua)}
     <img src="family-1.jpg" alt="Family swimming pool" loading="lazy">
     <img src="luxury-2.jpg" alt="Luxury swimming pool" loading="lazy">
     <img src="family-2.jpg" alt="Residential backyard pool" loading="lazy">
+    <img src="luxury-1.jpg" alt="Beautiful outdoor swimming pool" loading="lazy">
   </div>
 </section>
 
@@ -346,59 +494,112 @@ footer a {color:var(--aqua)}
     <h2>Ready for a cleaner pool?</h2>
     <p>Request your free estimate and tell us how we can help.</p>
     <p>Serving Las Vegas and North Las Vegas, Nevada.</p>
-    <p>Email us:<br>
-      <a href="mailto:hylpoolservicellc@gmail.com">hylpoolservicellc@gmail.com</a>
+
+    <p><strong>Call or text us:</strong><br>
+      <a href="tel:+17028242442">(702) 824-2442</a>
     </p>
+
+    <p><strong>Email us:</strong><br>
+      <a href="mailto:info@hlpoolservice.com">info@hlpoolservice.com</a>
+    </p>
+
+    <div class="actions">
+      <a class="btn" href="tel:+17028242442">Call Now</a>
+      <a class="btn btn-outline" href="sms:+17028242442">Send a Text</a>
+    </div>
   </div>
 
   <form id="quoteForm">
+    <h2 style="font-size:26px">Free Estimate</h2>
+
     <label>Full name
       <input name="name" autocomplete="name" required>
     </label>
+
     <label>Phone number
       <input name="phone" type="tel" autocomplete="tel" required>
     </label>
-    <label>Email address
-      <input name="email" type="email" autocomplete="email" required>
+
+    <label>Email address (optional)
+      <input name="email" type="email" autocomplete="email">
     </label>
+
     <label>ZIP code
-      <input name="zip" inputmode="numeric" autocomplete="postal-code" required>
+      <input name="zip" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{5}" maxlength="5" required>
     </label>
+
     <label>Service needed
-      <select name="service">
-        <option>Weekly Pool Service</option>
-        <option>Equipment Service</option>
+      <select name="service" required>
+        <option value="">Select a service</option>
+        <option>Weekly Pool Maintenance</option>
+        <option>Water Chemistry</option>
+        <option>Equipment Repairs</option>
         <option>Filter Cleaning</option>
         <option>Acid Washing</option>
-        <option>Pool Restoration</option>
+        <option>Green Pool Recovery</option>
+        <option>Tile Cleaning</option>
+        <option>Pool Resurfacing</option>
         <option>Other</option>
       </select>
     </label>
-    <label>Tell us about your pool
+
+    <label>Tell us about your pool (optional)
       <textarea name="message"></textarea>
     </label>
+
     <button class="btn" type="submit">Request Free Estimate</button>
-    <small>Opens your email app to send your request.</small>
+    <small>Opens your email app. Please press Send to complete your request.</small>
   </form>
 </section>
 
 </main>
 
 <footer>
-  <strong>H&L Pool Service LLC</strong>
+  <img src="logo.png" alt="H&L Pool Service LLC" loading="lazy">
+  <p><strong>H&L Pool Service LLC</strong></p>
   <p>Professional Pool Care • Las Vegas, Nevada</p>
-  <a href="mailto:hylpoolservicellc@gmail.com">Contact Us</a>
+  <p><a href="tel:+17028242442">(702) 824-2442</a></p>
+  <p><a href="mailto:info@hlpoolservice.com">info@hlpoolservice.com</a></p>
   <p>© 2026 H&L Pool Service LLC. All rights reserved.</p>
 </footer>
 
+<div class="mobile-contact">
+  <a class="call" href="tel:+17028242442">☎ Call Now</a>
+  <a class="text" href="sms:+17028242442">✉ Text Us</a>
+</div>
+
 <script>
+const menuToggle=document.getElementById('menuToggle');
+const navigation=document.getElementById('navigation');
+
+function closeMenu(){
+  navigation.classList.remove('open');
+  menuToggle.setAttribute('aria-expanded','false');
+  menuToggle.textContent='☰';
+}
+
+menuToggle.addEventListener('click',function(){
+  const open=navigation.classList.toggle('open');
+  this.setAttribute('aria-expanded',String(open));
+  this.textContent=open?'✕':'☰';
+});
+
+navigation.querySelectorAll('a').forEach(function(link){
+  link.addEventListener('click',closeMenu);
+});
+
+document.addEventListener('keydown',function(e){
+  if(e.key==='Escape')closeMenu();
+});
+
 document.getElementById('quoteForm').addEventListener('submit',function(e){
   e.preventDefault();
   const data=new FormData(this);
   const body=Array.from(data.entries())
     .map(([key,value])=>key+': '+value)
     .join('\n');
-  window.location.href='mailto:hylpoolservicellc@gmail.com?subject='+
+
+  window.location.href='mailto:info@hlpoolservice.com?subject='+
     encodeURIComponent('New Pool Service Estimate')+
     '&body='+encodeURIComponent(body);
 });
